@@ -6,4 +6,4 @@ If an advisory here is wrong or incomplete (affected versions, fix status, CVE, 
 
 ## PGP
 
-PGP key fingerprint: `<PGP FINGERPRINT>`
+PGP key fingerprint: `C4A1 A79E 1506 0980 898A 6128 9B4F 1EE4 600C 4A3B`
