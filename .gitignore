@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Agent tooling
+.claude/
+.superpowers/
+CLAUDE.md
+AGENTS.md
+
+# Environment
+.env
+.env.*
+.envrc
+
+# Python
+__pycache__/
+*.pyc
+.venv/
