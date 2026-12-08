@@ -11,8 +11,8 @@
 | Issue 1 | OS command injection, CWE-78. CVSS 3.1 AV:A/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H (6.8, Medium) |
 | Issue 2 | Use of hard-coded credentials, CWE-798. No CVE requested (credentials are retired) |
 | Status | Fixed. Coordinated disclosure. |
-| Published | <YYYY-MM-DD> |
-| Last updated | <YYYY-MM-DD> |
+| Published | 2026-12-08 |
+| Last updated | 2026-12-08 |
 
 ## Summary
 
@@ -55,8 +55,8 @@ For similar products: do not embed shared secrets in client firmware; provision 
 - 2026-07-08: Vendor provided test build 2025.9.14RC1; fix verified on a live device (both code paths closed, credentials removed).
 - 2026-07 (mid-month): Vendor's staged automatic rollout of 2025.9.14 to the fleet.
 - 2026-07-29: CVE requested from MITRE. No assignment after two follow-ups; withdrawal requested on 2026-11-22, not acknowledged by MITRE.
-- <YYYY-MM-DD>: CVE requested from VulDB.
-- <YYYY-MM-DD>: This advisory published.
+- 2026-12-08: This advisory published.
+- 2026-12-08: CVE requested from VulDB.
 
 The vendor was cooperative and fixed the issue quickly despite the product being discontinued.
 
@@ -70,4 +70,4 @@ Jonathan Seidner (seidnerj). Testing was performed only on the researcher's own 
 
 ## Changelog
 
-- <YYYY-MM-DD>: Initial publication.
+- 2026-12-08: Initial publication.

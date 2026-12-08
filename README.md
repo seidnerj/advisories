@@ -4,7 +4,7 @@ Advisories for vulnerabilities I found and reported through coordinated disclosu
 
 | ID | Product | Issue | CVE | Status | Published |
 |---|---|---|---|---|---|
-| [SA-2026-001](advisories/2026/SA-2026-001-starling-home-hub.md) | Starling Home Hub SHH-01 | Authenticated root command injection; credentials in public firmware | Pending | Fixed | <YYYY-MM-DD> |
+| [SA-2026-001](advisories/2026/SA-2026-001-starling-home-hub.md) | Starling Home Hub SHH-01 | Authenticated root command injection; credentials in public firmware | Pending | Fixed | 2026-12-08 |
 
 ## Disclosure policy
 
