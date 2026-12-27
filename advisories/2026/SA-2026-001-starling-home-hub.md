@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | ID | SA-2026-001 |
-| CVE | Pending |
+| CVE | CVE-2026-159712 (issue 1) |
 | Vendor | Starling Home LLC |
 | Product | Starling Home Hub, model SHH-01 (Google Nest to Apple HomeKit bridge) |
 | Affected | Firmware 2025.9.13 and earlier |
@@ -12,7 +12,7 @@
 | Issue 2 | Use of hard-coded credentials, CWE-798. No CVE requested (credentials are retired) |
 | Status | Fixed. Coordinated disclosure. |
 | Published | 2026-12-08 |
-| Last updated | 2026-12-08 |
+| Last updated | 2026-12-27 |
 
 ## Summary
 
@@ -57,6 +57,7 @@ For similar products: do not embed shared secrets in client firmware; provision 
 - 2026-07-29: CVE requested from MITRE. No assignment after two follow-ups; withdrawal requested on 2026-11-22, not acknowledged by MITRE.
 - 2026-12-08: This advisory published.
 - 2026-12-08: CVE requested from VulDB.
+- 2026-12-25: VulDB assigned and published CVE-2026-159712 for issue 1.
 
 The vendor was cooperative and fixed the issue quickly despite the product being discontinued.
 
@@ -66,8 +67,10 @@ Jonathan Seidner (seidnerj). Testing was performed only on the researcher's own 
 
 ## References
 
-- CVE: pending
+- CVE: https://www.cve.org/CVERecord?id=CVE-2026-159712
+- VulDB: https://vuldb.com/vuln/465249
 
 ## Changelog
 
 - 2026-12-08: Initial publication.
+- 2026-12-27: Added CVE-2026-159712.
